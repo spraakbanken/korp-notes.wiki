@@ -1,4 +1,4 @@
-# Notes on the Korp developers’ meeting in Zoom on 2022-10-14
+# Korp developers’ meeting on 2022-10-14 (Zoom)
 
 
 **Participants:**
